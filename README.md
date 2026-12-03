@@ -41,6 +41,8 @@
 | [Bunny Hood Speed Boost](https://ripdzl.github.io/OOT-Remake-Mods/#bunny-hood-speed-boost) | Choose the classic speed boost or a faster sprint with Postman dust. | [v1 (r2)](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-r2) · [v2 Sprint & Dust](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-v2) |
 | [Songbook Autoplay](https://ripdzl.github.io/OOT-Remake-Mods/#songbook-autoplay) | Play learned ocarina songs directly from the songbook. | [v1.0.2](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/songbook-autoplay-v1.0.2) |
 
+**Bunny Hood v2** uses one ZIP for Lichii build 457, Fritchii v6.5, Triforce, Longshot, and legacy Hookshot. On Lichii and Fritchii, extract **Bunny Hood Sprint** into the game's Mods folder and enable it in Add-Ons. The full collection on emulators requires a merged resource size table. [Download the shared v2 ZIP](https://github.com/ripDZL/OOT-Remake-Mods/releases/download/bunny-hood-speed-boost-v2/OoT-Remake-Bunny-Hood-Speed-Boost-v2-Game1.1.1.zip)
+
 ## Installation
 
 Use **game version 1.1.1** and choose the ZIP for your platform. [Mod catalog](https://ripdzl.github.io/OOT-Remake-Mods/#mods)

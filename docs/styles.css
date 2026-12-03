@@ -612,9 +612,6 @@ code {
   color: var(--muted);
   font-size: .8rem;
 }
-.platform-downloads .button-shared {
-  grid-column: 1 / -1;
-}
 .download-label {
   color: var(--muted);
   font-size: .8rem;
