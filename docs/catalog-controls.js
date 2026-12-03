@@ -6,7 +6,9 @@
   const entries = Array.from(document.querySelectorAll('.mod-card'), card => {
     const searchable = Array.from(card.querySelectorAll('h3, .card-body > p'), element => element.textContent)
       .join(' ').toLocaleLowerCase();
-    const downloads = new Map(Array.from(card.querySelectorAll('[data-platform]'), link => [link.dataset.platform, link]));
+    const downloads = Array.from(card.querySelectorAll('[data-platform]'), link => ({
+      link, platforms: link.dataset.platform.split(/\s+/),
+    }));
     return { card, searchable, downloads };
   });
 
@@ -16,12 +18,13 @@
     let visible = 0;
 
     for (const entry of entries) {
-      const matches = entry.searchable.includes(query) && (filter === 'all' || entry.downloads.has(filter));
+      const matches = entry.searchable.includes(query) &&
+        (filter === 'all' || entry.downloads.some(({ platforms }) => platforms.includes(filter)));
       entry.card.hidden = !matches;
       if (matches) visible += 1;
 
-      for (const [platform, link] of entry.downloads) {
-        link.classList.toggle('is-platform-match', platform === filter);
+      for (const { link, platforms } of entry.downloads) {
+        link.classList.toggle('is-platform-match', platforms.includes(filter));
       }
     }
 

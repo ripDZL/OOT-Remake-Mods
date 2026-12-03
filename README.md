@@ -38,7 +38,7 @@
 | [Lens and Mask](https://ripdzl.github.io/OOT-Remake-Mods/#lens-and-mask) | Toggle your mask while the Lenses of Truth stay active. | [v1.0.1–1.0.2](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/lens-and-mask-v1.0.2) |
 | [Mask Menu Unlock](https://ripdzl.github.io/OOT-Remake-Mods/#mask-menu-unlock) | Cycle through eight masks from Equipment after completing the Mask of Truth trading quest. | [v1.0.2–1.0.3](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/mask-menu-unlock-v1.0.3) |
 | [Classic Ledge Jump](https://ripdzl.github.io/OOT-Remake-Mods/#classic-ledge-jump) | Restore the automatic jump when running off a ledge. | [v1.1.0 test](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/classic-ledge-jump-v1.1.0) |
-| [Bunny Hood Speed Boost](https://ripdzl.github.io/OOT-Remake-Mods/#bunny-hood-speed-boost) | Run faster while wearing the Bunny Hood. | [Revision 2](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-r2) |
+| [Bunny Hood Speed Boost](https://ripdzl.github.io/OOT-Remake-Mods/#bunny-hood-speed-boost) | Choose the classic speed boost or a faster sprint with Postman dust. | [v1 (r2)](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-r2) · [v2 Sprint & Dust](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-v2) |
 | [Songbook Autoplay](https://ripdzl.github.io/OOT-Remake-Mods/#songbook-autoplay) | Play learned ocarina songs directly from the songbook. | [v1.0.2](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/songbook-autoplay-v1.0.2) |
 
 ## Installation
@@ -47,7 +47,7 @@ Use **game version 1.1.1** and choose the ZIP for your platform. [Mod catalog](h
 
 | Tested Windows build | Mod manager | Setup |
 | :-- | :-- | :-- |
-| Triforce v0.9.1 | [Triforce Manager v0.1.12 beta](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/triforce-mod-manager-v0.1.12) | [Triforce setup](https://ripdzl.github.io/OOT-Remake-Mods/#install-triforce) |
+| Triforce v0.9.1 | [Triforce Manager v0.1.13 beta](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/triforce-mod-manager-v0.1.13) | [Triforce setup](https://ripdzl.github.io/OOT-Remake-Mods/#install-triforce) |
 | Longshot v3.2.0 | [Longshot Manager v0.1.6 beta](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/longshot-mod-manager-v0.1.6) | [Longshot setup](https://ripdzl.github.io/OOT-Remake-Mods/#install-longshot) |
 
 Build the base game first. Drop the shared Triforce / Longshot ZIPs into your manager, enable the mods, and click **Play**. Both managers show build progress in a live terminal and let you cancel a running build.
@@ -62,7 +62,7 @@ The Windows managers use **Temple of Time** by default. Open **Theme** to switch
 
 All six gameplay mods loaded together on Triforce v0.9.1 and Lichii build 457. The retest verified the code patches, Bunny Hood hide and restore, and three arrow recoveries on both. Lichii also passed Lens and mask switching, a stick-only ledge jump, and Songbook Autoplay with Zelda’s Lullaby. The previous Windows tests also covered the six-mod stack on Longshot v3.2.0, Fritchii v6.5, and legacy Hookshot v3.0.2.
 
-Triforce Manager v0.1.12 keeps Triforce’s job-barrier optimization working with the adapted HUD of Time v1.0 on Triforce v0.9.1. [Triforce v0.9.1 release notes](https://git.triforceproject.com/triforce/downloads/releases/tag/v0.9.1)
+Triforce Manager v0.1.13 keeps Triforce’s job-barrier optimization working with the adapted HUD of Time v1.0 on Triforce v0.9.1. [Triforce v0.9.1 release notes](https://git.triforceproject.com/triforce/downloads/releases/tag/v0.9.1)
 
 | Mod | Triforce v0.9.1 / Longshot v3.2.0 | Hookshot v3.0.2 (legacy) | Lichii 457 | Fritchii v6.5 | Switch 2 |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -70,8 +70,10 @@ Triforce Manager v0.1.12 keeps Triforce’s job-barrier optimization working wit
 | Lens and Mask | v1.0.1 | v1.0.1 | v1.0.2 | v1.0.2 | — |
 | Mask Menu Unlock | v1.0.2 | v1.0.2 | v1.0.2 | v1.0.3 | — |
 | Classic Ledge Jump | v1.1.0 test | v1.1.0 test | v1.1.0 test | v1.1.0 test | Hardware test |
-| Bunny Hood Speed Boost | Revision 2 | Revision 2 | Revision 2 | Revision 2 | Hardware test |
+| Bunny Hood Speed Boost | v1 (r2) / v2 | v1 (r2) / v2 | v1 (r2) / v2 | v1 (r2) / v2 | v1 hardware test |
 | Songbook Autoplay | v1.0.2 | v1.0.2 | v1.0.2 | v1.0.2 | Hardware test |
+
+Enable one Bunny Hood edition at a time. On Lichii and Fritchii, the full collection with v2 was tested with a merged resource size table for Sprint, Arrow Recovery, and Mask Menu Unlock, with Max Resolution disabled. [v2 setup and release notes](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-v2)
 
 **Hardware test** packages are available for the listed mods. Physical console compatibility is unverified.
 
