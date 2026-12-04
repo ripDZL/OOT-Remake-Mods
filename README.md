@@ -41,7 +41,7 @@
 | [Bunny Hood Speed Boost](https://ripdzl.github.io/OOT-Remake-Mods/#bunny-hood-speed-boost) | Choose the classic speed boost or a faster sprint with Postman dust. | [v1 (r2)](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-r2) · [v2 Sprint & Dust](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-v2) |
 | [Songbook Autoplay](https://ripdzl.github.io/OOT-Remake-Mods/#songbook-autoplay) | Play learned ocarina songs directly from the songbook. | [v1.0.2](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/songbook-autoplay-v1.0.2) |
 
-**Bunny Hood v2** uses one ZIP for Lichii build 457, Fritchii v6.5, Triforce, Longshot, and legacy Hookshot. On Lichii and Fritchii, extract **Bunny Hood Sprint** into the game's Mods folder and enable it in Add-Ons. The full collection on emulators requires a merged resource size table. [Download the shared v2 ZIP](https://github.com/ripDZL/OOT-Remake-Mods/releases/download/bunny-hood-speed-boost-v2/OoT-Remake-Bunny-Hood-Speed-Boost-v2-Game1.1.1.zip)
+**Bunny Hood v2** has a Windows manager ZIP and an emulator ZIP with the merged resource size table built in. [Triforce / Longshot / legacy Hookshot ZIP](https://github.com/ripDZL/OOT-Remake-Mods/releases/download/bunny-hood-speed-boost-v2/OoT-Remake-Bunny-Hood-Speed-Boost-v2-Game1.1.1.zip) · [Lichii / Fritchii ZIP](https://github.com/ripDZL/OOT-Remake-Mods/releases/download/bunny-hood-speed-boost-v2/OoT-Remake-Bunny-Hood-Speed-Boost-v2-Game1.1.1-Lichii-Fritchii.zip)
 
 ## Installation
 
@@ -75,13 +75,13 @@ Triforce Manager v0.1.13 keeps Triforce’s job-barrier optimization working wit
 | Bunny Hood Speed Boost | v1 (r2) / v2 | v1 (r2) / v2 | v1 (r2) / v2 | v1 (r2) / v2 | v1 hardware test |
 | Songbook Autoplay | v1.0.2 | v1.0.2 | v1.0.2 | v1.0.2 | Hardware test |
 
-Enable one Bunny Hood edition at a time. On Lichii and Fritchii, the full collection with v2 was tested with a merged resource size table for Sprint, Arrow Recovery, and Mask Menu Unlock, with Max Resolution disabled. [v2 setup and release notes](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-v2)
+Enable one Bunny Hood edition at a time. On Lichii and Fritchii, extract **Bunny Hood v2** into the game's Mods folder and enable it in Add-Ons. If you use Arrow Recovery with v2, name its mod folder **`Z Arrow Recovery`** so the merged table takes priority. Both emulators passed the combined test with Arrow Recovery, Mask Menu Unlock, and Max Resolution enabled. [v2 setup and release notes](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-v2)
 
 **Hardware test** packages are available for the listed mods. Physical console compatibility is unverified.
 
 Use **Dynamic FPS** with the full Lichii collection. The separate FPS Unlock conflicts with Songbook Autoplay. Fritchii's main High Refresh mode works with the collection. Its additional High Refresh fixes are skipped. Start at 60 FPS.
 
-Use the ZIP for your platform. **Enable one Arrow Recovery edition at a time** and keep its packaged folder name. Recovery covers normal arrows. Trees, water, full quivers, minigames, and long-session cleanup still need broader testing.
+Use the ZIP for your platform and enable one Arrow Recovery edition at a time. Recovery covers normal arrows. Trees, water, full quivers, minigames, and long-session cleanup still need broader testing.
 
 ## Report an issue
 
