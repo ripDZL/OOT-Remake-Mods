@@ -38,10 +38,10 @@
 | [Lens and Mask](https://ripdzl.github.io/OOT-Remake-Mods/#lens-and-mask) | Toggle your mask while the Lenses of Truth stay active. | [v1.0.1–1.0.2](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/lens-and-mask-v1.0.2) |
 | [Mask Menu Unlock](https://ripdzl.github.io/OOT-Remake-Mods/#mask-menu-unlock) | Cycle through eight masks from Equipment after completing the Mask of Truth trading quest. | [v1.0.2–1.0.3](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/mask-menu-unlock-v1.0.3) |
 | [Classic Ledge Jump](https://ripdzl.github.io/OOT-Remake-Mods/#classic-ledge-jump) | Restore the automatic jump when running off a ledge. | [v1.1.0 test](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/classic-ledge-jump-v1.1.0) |
-| [Bunny Hood Speed Boost](https://ripdzl.github.io/OOT-Remake-Mods/#bunny-hood-speed-boost) | Choose the classic speed boost or a faster sprint with Postman dust. | [v1 (r2)](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-r2) · [v2 Sprint & Dust](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-v2) |
+| [Bunny Hood Speed Boost](https://ripdzl.github.io/OOT-Remake-Mods/#bunny-hood-speed-boost) | Choose the classic speed boost or a faster sprint with Postman dust. | [v1 (r2)](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-r2) · [v2.1 Sprint Toggle & Dust](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-v2.1) |
 | [Songbook Autoplay](https://ripdzl.github.io/OOT-Remake-Mods/#songbook-autoplay) | Play learned ocarina songs directly from the songbook. | [v1.0.2](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/songbook-autoplay-v1.0.2) |
 
-**Bunny Hood v2** has a Windows manager ZIP and an emulator ZIP with the merged resource size table built in. [Triforce / Longshot / legacy Hookshot ZIP](https://github.com/ripDZL/OOT-Remake-Mods/releases/download/bunny-hood-speed-boost-v2/OoT-Remake-Bunny-Hood-Speed-Boost-v2-Game1.1.1.zip) · [Lichii / Fritchii ZIP](https://github.com/ripDZL/OOT-Remake-Mods/releases/download/bunny-hood-speed-boost-v2/OoT-Remake-Bunny-Hood-Speed-Boost-v2-Game1.1.1-Lichii-Fritchii.zip)
+**Bunny Hood v2.1** follows Link’s sprint state and supports Longshot’s L3 toggle. The emulator ZIP includes the merged resource size table. [v2.1 Triforce / Longshot ZIP](https://github.com/ripDZL/OOT-Remake-Mods/releases/download/bunny-hood-speed-boost-v2.1/OoT-Remake-Bunny-Hood-Speed-Boost-v2.1-Game1.1.1-Triforce-Longshot.zip) · [v2.1 Lichii / Fritchii ZIP](https://github.com/ripDZL/OOT-Remake-Mods/releases/download/bunny-hood-speed-boost-v2.1/OoT-Remake-Bunny-Hood-Speed-Boost-v2.1-Game1.1.1-Lichii-Fritchii.zip) · [v2 legacy Hookshot ZIP](https://github.com/ripDZL/OOT-Remake-Mods/releases/download/bunny-hood-speed-boost-v2/OoT-Remake-Bunny-Hood-Speed-Boost-v2-Game1.1.1.zip)
 
 ## Installation
 
@@ -75,7 +75,7 @@ Triforce Manager v0.1.13 keeps Triforce’s job-barrier optimization working wit
 | Bunny Hood Speed Boost | v1 (r2) / v2 | v1 (r2) / v2 | v1 (r2) / v2 | v1 (r2) / v2 | v1 hardware test |
 | Songbook Autoplay | v1.0.2 | v1.0.2 | v1.0.2 | v1.0.2 | Hardware test |
 
-Enable one Bunny Hood edition at a time. On Lichii and Fritchii, extract **Bunny Hood v2** into the game's Mods folder and enable it in Add-Ons. If you use Arrow Recovery with v2, name its mod folder **`Z Arrow Recovery`** so the merged table takes priority. Both emulators passed the combined test with Arrow Recovery, Mask Menu Unlock, and Max Resolution enabled. [v2 setup and release notes](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-v2)
+Enable one Bunny Hood edition at a time. On Lichii and Fritchii, extract **Bunny Hood v2** into the game's Mods folder and enable it in Add-Ons. If you use Arrow Recovery with v2, name its mod folder **`Z Arrow Recovery`** so the merged table takes priority. Both emulators passed held-sprint testing on v2.1. [v2.1 setup and release notes](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-v2.1)
 
 **Hardware test** packages are available for the listed mods. Physical console compatibility is unverified.
 
