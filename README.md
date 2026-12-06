@@ -49,8 +49,8 @@ Use **game version 1.1.1** and choose the ZIP for your platform. [Mod catalog](h
 
 | Tested Windows build | Mod manager | Setup |
 | :-- | :-- | :-- |
-| Triforce v0.9.2 | [Triforce Manager v0.1.13 beta](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/triforce-mod-manager-v0.1.13) | [Triforce setup](https://ripdzl.github.io/OOT-Remake-Mods/#install-triforce) |
-| Longshot v3.2.0 | [Longshot Manager v0.1.6 beta](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/longshot-mod-manager-v0.1.6) | [Longshot setup](https://ripdzl.github.io/OOT-Remake-Mods/#install-longshot) |
+| Triforce v0.9.3.1 | [Triforce Manager v0.1.13 beta](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/triforce-mod-manager-v0.1.13) | [Triforce setup](https://ripdzl.github.io/OOT-Remake-Mods/#install-triforce) |
+| Longshot v4.0.0 | [Longshot Manager v0.1.8 beta](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/longshot-mod-manager-v0.1.8) | [Longshot setup](https://ripdzl.github.io/OOT-Remake-Mods/#install-longshot) |
 
 Build the base game first. Drop the shared Triforce / Longshot ZIPs into your manager, enable the mods, and click **Play**. Both managers show build progress in a live terminal and let you cancel a running build.
 
@@ -62,11 +62,11 @@ The Windows managers use **Temple of Time** by default. Open **Theme** to switch
 
 ## Compatibility
 
-All six public gameplay mods loaded together on Triforce v0.9.2 with Bunny Hood v1. Gameplay checks covered arrow pickup, Bunny Hood hide and restore, Lens controls, all eight masks, automatic ledge jumping, and Songbook Autoplay. Bunny Hood v2.1 passed separate sprint and dust checks. Earlier collection tests covered Longshot v3.2.0, Lichii build 457, Fritchii v6.5, and legacy Hookshot v3.0.2.
+All six public gameplay mods loaded together on Triforce v0.9.3.1 with Bunny Hood v1. Gameplay checks covered arrow pickup, Lens controls, all eight masks, automatic ledge jumping, and Songbook Autoplay. Bunny Hood v2.1 passed separate sprint, dust, and hood visibility checks. Triforce Manager v0.1.13 also preserved all three job-barrier hooks with the adapted HUD of Time v1.0. [Triforce v0.9.3.1 release notes](https://git.triforceproject.com/triforce/downloads/releases/tag/v0.9.3.1)
 
-Triforce Manager v0.1.13 keeps Triforce’s job-barrier optimization working with the adapted HUD of Time v1.0 on Triforce v0.9.2. [Triforce v0.9.2 release notes](https://git.triforceproject.com/triforce/downloads/releases/tag/v0.9.2)
+Longshot Manager v0.1.8 built and launched a modded Longshot v4.0.0 profile. Gameplay testing covered arrow recovery and using Lens with Bunny Hood v2.1. Earlier Longshot v3.2.0 testing covered the six public mods together. [Longshot Manager release notes](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/longshot-mod-manager-v0.1.8)
 
-| Mod | Triforce v0.9.2 / Longshot v3.2.0 | Hookshot v3.0.2 (legacy) | Lichii 457 | Fritchii v6.5 | Switch 2 |
+| Mod | Triforce / Longshot ZIP | Hookshot v3.0.2 (legacy) | Lichii 457 | Fritchii v6.5 | Switch 2 |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | TOTK-style Arrow Recovery | v0.0.7 | v0.0.7 | v0.0.8 | v0.0.7 | — |
 | Lens and Mask | v1.0.1 | v1.0.1 | v1.0.2 | v1.0.2 | — |
