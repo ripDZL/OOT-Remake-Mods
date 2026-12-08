@@ -28,21 +28,25 @@
   </thead>
   <tbody>
     <tr>
-      <td align="center"><img src="docs/assets/ice-arrow-water-platforms.webp" width="272" alt="Link aims his bow beside an ice platform in the Water Temple"></td>
+      <td align="center"><img src="docs/assets/ice-arrow-water-platforms.webp" width="272" alt="Link aims his bow beside an ice platform in the Water Temple"><br>
+        <a href="https://peertbdzl.duckdns.org/w/su9Z3yMBLvkCxWxvxAKPkV">Watch preview</a>
+      </td>
       <td>
         <strong><a href="https://ripdzl.github.io/OOT-Remake-Mods/#ice-arrow-water-platforms">Ice Arrow Water Platforms</a></strong><br>
         <strong>Created</strong> Dec 7, 2026 · <strong>Updated</strong> Dec 8, 2026<br>
         Shoot an Ice Arrow into water to create a floating platform that lasts about 60 seconds.<br>
-        <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/ice-arrow-water-platforms-v0.2.4">Release v0.2.4</a> · <a href="https://peertbdzl.duckdns.org/w/su9Z3yMBLvkCxWxvxAKPkV">Watch preview</a>
+        <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/ice-arrow-water-platforms-v0.2.4">Release v0.2.4</a>
       </td>
     </tr>
     <tr>
-      <td align="center"><img src="docs/assets/arrow-recovery-sparkles.png" width="136" alt="White pickup sparkles mark three recoverable arrows embedded in stone"></td>
+      <td align="center"><img src="docs/assets/arrow-recovery-sparkles.png" width="136" alt="White pickup sparkles mark three recoverable arrows embedded in stone"><br>
+        <a href="https://peertbdzl.duckdns.org/w/fJVjjtvEkaHCHmRN2x87Ed">Watch preview</a>
+      </td>
       <td>
         <strong><a href="https://ripdzl.github.io/OOT-Remake-Mods/#totk-style-arrow-recovery">TOTK-style Arrow Recovery</a></strong><br>
         <strong>Created</strong> Nov 18, 2026 · <strong>Updated</strong> Dec 5, 2026<br>
         Recover missed normal arrows with an embedded-arrow effect and white pickup sparkle.<br>
-        <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/totk-style-arrow-recovery-v0.0.8">Releases v0.0.7–0.0.8</a> · <a href="https://peertbdzl.duckdns.org/w/fJVjjtvEkaHCHmRN2x87Ed">Watch preview</a>
+        <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/totk-style-arrow-recovery-v0.0.8">Releases v0.0.7–0.0.8</a>
       </td>
     </tr>
     <tr>
@@ -55,40 +59,48 @@
       </td>
     </tr>
     <tr>
-      <td align="center"><img src="docs/assets/mask-menu.webp" width="272" alt="Adult Link wears the Skull Mask in the Equipment menu"></td>
+      <td align="center"><img src="docs/assets/mask-menu.webp" width="272" alt="Adult Link wears the Skull Mask in the Equipment menu"><br>
+        <a href="https://peertbdzl.duckdns.org/w/h2nHrhSCW8rs3b4LsPCPsk">Watch preview</a>
+      </td>
       <td>
         <strong><a href="https://ripdzl.github.io/OOT-Remake-Mods/#mask-menu-unlock">Mask Menu Unlock</a></strong><br>
         <strong>Created</strong> Nov 10, 2026 · <strong>Updated</strong> Nov 21, 2026<br>
         Cycle through eight masks from Equipment after completing the Mask of Truth trading quest.<br>
-        <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/mask-menu-unlock-v1.0.3">Releases v1.0.2–1.0.3</a> · <a href="https://peertbdzl.duckdns.org/w/h2nHrhSCW8rs3b4LsPCPsk">Watch preview</a>
+        <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/mask-menu-unlock-v1.0.3">Releases v1.0.2–1.0.3</a>
       </td>
     </tr>
     <tr>
-      <td align="center"><img src="docs/assets/ledge-jump.webp" width="272" alt="Link jumps down a stone stairway in Kakariko Village"></td>
+      <td align="center"><img src="docs/assets/ledge-jump.webp" width="272" alt="Link jumps down a stone stairway in Kakariko Village"><br>
+        <a href="https://peertbdzl.duckdns.org/w/h53LUz9Mfz12Yh9uGNXUr9">Watch preview</a>
+      </td>
       <td>
         <strong><a href="https://ripdzl.github.io/OOT-Remake-Mods/#classic-ledge-jump">Classic Ledge Jump</a></strong><br>
         <strong>Created</strong> Nov 9, 2026 · <strong>Updated</strong> Nov 18, 2026<br>
         Restore the automatic jump when running off a ledge.<br>
-        <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/classic-ledge-jump-v1.1.0">Test release v1.1.0</a> · <a href="https://peertbdzl.duckdns.org/w/h53LUz9Mfz12Yh9uGNXUr9">Watch preview</a>
+        <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/classic-ledge-jump-v1.1.0">Test release v1.1.0</a>
       </td>
     </tr>
     <tr>
-      <td align="center"><img src="docs/assets/bunny-hood.png" width="272" alt="Link wears the Bunny Hood beside a river"></td>
+      <td align="center"><img src="docs/assets/bunny-hood.png" width="272" alt="Link wears the Bunny Hood beside a river"><br>
+        <a href="https://peertbdzl.duckdns.org/w/qyc1JvSfBgzKfWYApx7VKf">Watch v1</a> · <a href="https://peertbdzl.duckdns.org/w/t3gN6kYYieV8ndxCZhbGbu">Watch v2</a>
+      </td>
       <td>
         <strong><a href="https://ripdzl.github.io/OOT-Remake-Mods/#bunny-hood-speed-boost">Bunny Hood Speed Boost</a></strong><br>
         <strong>Created</strong> Nov 7, 2026 · <strong>Updated</strong> Dec 5, 2026<br>
         Choose the classic speed boost or a faster sprint with Postman dust. v2.1 follows Link’s sprint state and supports Longshot’s L3 toggle. The emulator ZIP includes the merged resource size table.<br>
-        <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-r2">Release v1 (r2)</a> · <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-v2.1">Release v2.1</a> · <a href="https://peertbdzl.duckdns.org/w/qyc1JvSfBgzKfWYApx7VKf">Watch v1</a> · <a href="https://peertbdzl.duckdns.org/w/t3gN6kYYieV8ndxCZhbGbu">Watch v2</a><br>
+        <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-r2">Release v1 (r2)</a> · <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-v2.1">Release v2.1</a><br>
         <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/download/bunny-hood-speed-boost-v2.1/OoT-Remake-Bunny-Hood-Speed-Boost-v2.1-Game1.1.1-Triforce-Longshot.zip">v2.1 Triforce / Longshot ZIP</a> · <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/download/bunny-hood-speed-boost-v2.1/OoT-Remake-Bunny-Hood-Speed-Boost-v2.1-Game1.1.1-Lichii-Fritchii.zip">v2.1 Lichii / Fritchii ZIP</a> · <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/download/bunny-hood-speed-boost-v2/OoT-Remake-Bunny-Hood-Speed-Boost-v2-Game1.1.1.zip">v2 legacy Hookshot ZIP</a>
       </td>
     </tr>
     <tr>
-      <td align="center"><img src="docs/assets/songbook.webp" width="272" alt="Zelda’s Lullaby highlighted in the Ocarina songbook"></td>
+      <td align="center"><img src="docs/assets/songbook.webp" width="272" alt="Zelda’s Lullaby highlighted in the Ocarina songbook"><br>
+        <a href="https://peertbdzl.duckdns.org/w/8S3X2UApJgFtAPJhjhC7tA">Watch preview</a>
+      </td>
       <td>
         <strong><a href="https://ripdzl.github.io/OOT-Remake-Mods/#songbook-autoplay">Songbook Autoplay</a></strong><br>
         <strong>Created</strong> Nov 7, 2026 · <strong>Updated</strong> Nov 18, 2026<br>
         Play learned ocarina songs directly from the songbook.<br>
-        <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/songbook-autoplay-v1.0.2">Release v1.0.2</a> · <a href="https://peertbdzl.duckdns.org/w/8S3X2UApJgFtAPJhjhC7tA">Watch preview</a>
+        <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/songbook-autoplay-v1.0.2">Release v1.0.2</a>
       </td>
     </tr>
   </tbody>
