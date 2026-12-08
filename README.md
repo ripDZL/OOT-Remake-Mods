@@ -20,29 +20,72 @@
 ## Gameplay mods
 
 <table>
-  <tr>
-    <td width="50%">
-      <a href="https://ripdzl.github.io/OOT-Remake-Mods/#classic-ledge-jump"><img src="docs/assets/ledge-jump.webp" width="440" alt="Link jumps down a stone stairway in Kakariko Village"></a><br>
-      <strong>Classic Ledge Jump</strong>
-    </td>
-    <td width="50%">
-      <a href="https://ripdzl.github.io/OOT-Remake-Mods/#lens-and-mask"><img src="docs/assets/lens-and-mask.webp" width="440" alt="Link wears the Bunny Hood inside the purple Lens of Truth effect"></a><br>
-      <strong>Lens and Mask</strong>
-    </td>
-  </tr>
+  <thead>
+    <tr>
+      <th scope="col">Screenshot</th>
+      <th scope="col">Mod and release links</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><img src="docs/assets/ice-arrow-water-platforms.webp" width="272" alt="Link aims his bow beside an ice platform in the Water Temple"></td>
+      <td>
+        <strong><a href="https://ripdzl.github.io/OOT-Remake-Mods/#ice-arrow-water-platforms">Ice Arrow Water Platforms</a></strong><br>
+        Shoot an Ice Arrow into water to create a floating platform that lasts about 60 seconds.<br>
+        <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/ice-arrow-water-platforms-v0.2.4">Release v0.2.4</a> · <a href="https://peertbdzl.duckdns.org/w/su9Z3yMBLvkCxWxvxAKPkV">Watch preview</a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><img src="docs/assets/arrow-recovery-sparkles.png" width="136" alt="White pickup sparkles mark three recoverable arrows embedded in stone"></td>
+      <td>
+        <strong><a href="https://ripdzl.github.io/OOT-Remake-Mods/#totk-style-arrow-recovery">TOTK-style Arrow Recovery</a></strong><br>
+        Recover missed normal arrows with an embedded-arrow effect and white pickup sparkle.<br>
+        <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/totk-style-arrow-recovery-v0.0.8">Releases v0.0.7–0.0.8</a> · <a href="https://peertbdzl.duckdns.org/w/fJVjjtvEkaHCHmRN2x87Ed">Watch preview</a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><img src="docs/assets/lens-and-mask.webp" width="272" alt="Link wears the Bunny Hood inside the purple Lens of Truth effect"></td>
+      <td>
+        <strong><a href="https://ripdzl.github.io/OOT-Remake-Mods/#lens-and-mask">Lens and Mask</a></strong><br>
+        Toggle your mask while the Lens of Truth stays active.<br>
+        <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/lens-and-mask-v1.0.2">Releases v1.0.1–1.0.2</a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><img src="docs/assets/mask-menu.webp" width="272" alt="Adult Link wears the Skull Mask in the Equipment menu"></td>
+      <td>
+        <strong><a href="https://ripdzl.github.io/OOT-Remake-Mods/#mask-menu-unlock">Mask Menu Unlock</a></strong><br>
+        Cycle through eight masks from Equipment after completing the Mask of Truth trading quest.<br>
+        <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/mask-menu-unlock-v1.0.3">Releases v1.0.2–1.0.3</a> · <a href="https://peertbdzl.duckdns.org/w/h2nHrhSCW8rs3b4LsPCPsk">Watch preview</a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><img src="docs/assets/ledge-jump.webp" width="272" alt="Link jumps down a stone stairway in Kakariko Village"></td>
+      <td>
+        <strong><a href="https://ripdzl.github.io/OOT-Remake-Mods/#classic-ledge-jump">Classic Ledge Jump</a></strong><br>
+        Restore the automatic jump when running off a ledge.<br>
+        <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/classic-ledge-jump-v1.1.0">Test release v1.1.0</a> · <a href="https://peertbdzl.duckdns.org/w/h53LUz9Mfz12Yh9uGNXUr9">Watch preview</a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><img src="docs/assets/bunny-hood.png" width="272" alt="Link wears the Bunny Hood beside a river"></td>
+      <td>
+        <strong><a href="https://ripdzl.github.io/OOT-Remake-Mods/#bunny-hood-speed-boost">Bunny Hood Speed Boost</a></strong><br>
+        Choose the classic speed boost or a faster sprint with Postman dust. v2.1 follows Link’s sprint state and supports Longshot’s L3 toggle. The emulator ZIP includes the merged resource size table.<br>
+        <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-r2">Release v1 (r2)</a> · <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-v2.1">Release v2.1</a> · <a href="https://peertbdzl.duckdns.org/w/qyc1JvSfBgzKfWYApx7VKf">Watch v1</a> · <a href="https://peertbdzl.duckdns.org/w/t3gN6kYYieV8ndxCZhbGbu">Watch v2</a><br>
+        <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/download/bunny-hood-speed-boost-v2.1/OoT-Remake-Bunny-Hood-Speed-Boost-v2.1-Game1.1.1-Triforce-Longshot.zip">v2.1 Triforce / Longshot ZIP</a> · <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/download/bunny-hood-speed-boost-v2.1/OoT-Remake-Bunny-Hood-Speed-Boost-v2.1-Game1.1.1-Lichii-Fritchii.zip">v2.1 Lichii / Fritchii ZIP</a> · <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/download/bunny-hood-speed-boost-v2/OoT-Remake-Bunny-Hood-Speed-Boost-v2-Game1.1.1.zip">v2 legacy Hookshot ZIP</a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><img src="docs/assets/songbook.webp" width="272" alt="Zelda’s Lullaby highlighted in the Ocarina songbook"></td>
+      <td>
+        <strong><a href="https://ripdzl.github.io/OOT-Remake-Mods/#songbook-autoplay">Songbook Autoplay</a></strong><br>
+        Play learned ocarina songs directly from the songbook.<br>
+        <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/songbook-autoplay-v1.0.2">Release v1.0.2</a> · <a href="https://peertbdzl.duckdns.org/w/8S3X2UApJgFtAPJhjhC7tA">Watch preview</a>
+      </td>
+    </tr>
+  </tbody>
 </table>
-
-| Mod | What it changes | Release notes |
-| :-- | :-- | :-- |
-| [Ice Arrow Water Platforms](https://ripdzl.github.io/OOT-Remake-Mods/#ice-arrow-water-platforms) | Shoot an Ice Arrow into water to create a floating platform that lasts about 60 seconds. [Watch the showcase](https://peertbdzl.duckdns.org/w/su9Z3yMBLvkCxWxvxAKPkV) | [v0.2.4](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/ice-arrow-water-platforms-v0.2.4) |
-| [TOTK-style Arrow Recovery](https://ripdzl.github.io/OOT-Remake-Mods/#totk-style-arrow-recovery) | Recover missed normal arrows with an embedded-arrow effect and white pickup sparkle. | [v0.0.7–0.0.8](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/totk-style-arrow-recovery-v0.0.8) |
-| [Lens and Mask](https://ripdzl.github.io/OOT-Remake-Mods/#lens-and-mask) | Toggle your mask while the Lens of Truth stays active. | [v1.0.1–1.0.2](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/lens-and-mask-v1.0.2) |
-| [Mask Menu Unlock](https://ripdzl.github.io/OOT-Remake-Mods/#mask-menu-unlock) | Cycle through eight masks from Equipment after completing the Mask of Truth trading quest. | [v1.0.2–1.0.3](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/mask-menu-unlock-v1.0.3) |
-| [Classic Ledge Jump](https://ripdzl.github.io/OOT-Remake-Mods/#classic-ledge-jump) | Restore the automatic jump when running off a ledge. | [v1.1.0 test](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/classic-ledge-jump-v1.1.0) |
-| [Bunny Hood Speed Boost](https://ripdzl.github.io/OOT-Remake-Mods/#bunny-hood-speed-boost) | Choose the classic speed boost or a faster sprint with Postman dust. | [v1 (r2)](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-r2) · [v2.1 Sprint Toggle & Dust](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-v2.1) |
-| [Songbook Autoplay](https://ripdzl.github.io/OOT-Remake-Mods/#songbook-autoplay) | Play learned ocarina songs directly from the songbook. | [v1.0.2](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/songbook-autoplay-v1.0.2) |
-
-**Bunny Hood v2.1** follows Link’s sprint state and supports Longshot’s L3 toggle. The emulator ZIP includes the merged resource size table. [v2.1 Triforce / Longshot ZIP](https://github.com/ripDZL/OOT-Remake-Mods/releases/download/bunny-hood-speed-boost-v2.1/OoT-Remake-Bunny-Hood-Speed-Boost-v2.1-Game1.1.1-Triforce-Longshot.zip) · [v2.1 Lichii / Fritchii ZIP](https://github.com/ripDZL/OOT-Remake-Mods/releases/download/bunny-hood-speed-boost-v2.1/OoT-Remake-Bunny-Hood-Speed-Boost-v2.1-Game1.1.1-Lichii-Fritchii.zip) · [v2 legacy Hookshot ZIP](https://github.com/ripDZL/OOT-Remake-Mods/releases/download/bunny-hood-speed-boost-v2/OoT-Remake-Bunny-Hood-Speed-Boost-v2-Game1.1.1.zip)
 
 ## Installation
 
