@@ -34,6 +34,7 @@
 
 | Mod | What it changes | Release notes |
 | :-- | :-- | :-- |
+| [Ice Arrow Water Platforms](https://ripdzl.github.io/OOT-Remake-Mods/#ice-arrow-water-platforms) | Shoot an Ice Arrow into water to create a floating platform that lasts about 60 seconds. [Watch the showcase](https://peertbdzl.duckdns.org/w/su9Z3yMBLvkCxWxvxAKPkV) | [v0.2.4](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/ice-arrow-water-platforms-v0.2.4) |
 | [TOTK-style Arrow Recovery](https://ripdzl.github.io/OOT-Remake-Mods/#totk-style-arrow-recovery) | Recover missed normal arrows with an embedded-arrow effect and white pickup sparkle. | [v0.0.7–0.0.8](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/totk-style-arrow-recovery-v0.0.8) |
 | [Lens and Mask](https://ripdzl.github.io/OOT-Remake-Mods/#lens-and-mask) | Toggle your mask while the Lens of Truth stays active. | [v1.0.1–1.0.2](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/lens-and-mask-v1.0.2) |
 | [Mask Menu Unlock](https://ripdzl.github.io/OOT-Remake-Mods/#mask-menu-unlock) | Cycle through eight masks from Equipment after completing the Mask of Truth trading quest. | [v1.0.2–1.0.3](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/mask-menu-unlock-v1.0.3) |
@@ -49,8 +50,8 @@ Use **game version 1.1.1** and choose the ZIP for your platform. [Mod catalog](h
 
 | Tested Windows build | Mod manager | Setup |
 | :-- | :-- | :-- |
-| Triforce v0.9.3.1 | [Triforce Manager v0.1.13 beta](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/triforce-mod-manager-v0.1.13) | [Triforce setup](https://ripdzl.github.io/OOT-Remake-Mods/#install-triforce) |
-| Longshot v4.0.0 | [Longshot Manager v0.1.8 beta](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/longshot-mod-manager-v0.1.8) | [Longshot setup](https://ripdzl.github.io/OOT-Remake-Mods/#install-longshot) |
+| Triforce v0.9.3.1 | [Triforce Manager v0.1.14 beta](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/triforce-mod-manager-v0.1.14) | [Triforce setup](https://ripdzl.github.io/OOT-Remake-Mods/#install-triforce) |
+| Longshot v4.1.0 | [Longshot Manager v0.1.10 beta](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/longshot-mod-manager-v0.1.10) | [Longshot setup](https://ripdzl.github.io/OOT-Remake-Mods/#install-longshot) |
 
 Build the base game first. Drop the shared Triforce / Longshot ZIPs into your manager, enable the mods, and click **Play**. Both managers show build progress in a live terminal and let you cancel a running build.
 
@@ -62,12 +63,15 @@ The Windows managers use **Temple of Time** by default. Open **Theme** to switch
 
 ## Compatibility
 
-All six public gameplay mods loaded together on Triforce v0.9.3.1 with Bunny Hood v1. Gameplay checks covered arrow pickup, Lens controls, all eight masks, automatic ledge jumping, and Songbook Autoplay. Bunny Hood v2.1 passed separate sprint, dust, and hood visibility checks. Triforce Manager v0.1.13 also preserved all three job-barrier hooks with the adapted HUD of Time v1.0. [Triforce v0.9.3.1 release notes](https://git.triforceproject.com/triforce/downloads/releases/tag/v0.9.3.1)
+The original six gameplay mods loaded together on Triforce v0.9.3.1 with Bunny Hood v1. Gameplay checks covered arrow pickup, Lens controls, all eight masks, automatic ledge jumping, and Songbook Autoplay. Bunny Hood v2.1 passed separate sprint, dust, and hood visibility checks. Manager v0.1.14 merged actor registries and resource budgets for Ice Arrow Water Platforms and Arrow Recovery. [Triforce v0.9.3.1 release notes](https://git.triforceproject.com/triforce/downloads/releases/tag/v0.9.3.1)
 
-Longshot Manager v0.1.8 built and launched a modded Longshot v4.0.0 profile. Gameplay testing covered arrow recovery and using Lens with Bunny Hood v2.1. Earlier Longshot v3.2.0 testing covered the six public mods together. [Longshot Manager release notes](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/longshot-mod-manager-v0.1.8)
+Longshot Manager v0.1.10 found the launcher-installed Longshot v4.1.0 builder and loaded a copied Water Temple save with 12 mods enabled. Earlier Longshot v4.0.0 gameplay checks covered arrow recovery and using Lens with Bunny Hood v2.1. [Longshot Manager release notes](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/longshot-mod-manager-v0.1.10)
+
+Ice Arrow Water Platforms v0.2.4 loaded with its patches applied on Triforce v0.9.3.1, Longshot v4.1.0, and legacy Hookshot v3.0.2. Floe creation and expiry were verified in the Water Temple on Lichii build 457 and Fritchii v6.5. [Ice platform setup and test notes](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/ice-arrow-water-platforms-v0.2.4)
 
 | Mod | Triforce / Longshot ZIP | Hookshot v3.0.2 (legacy) | Lichii 457 | Fritchii v6.5 | Switch 2 |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| Ice Arrow Water Platforms | v0.2.4 | v0.2.4 | v0.2.4 | v0.2.4 | — |
 | TOTK-style Arrow Recovery | v0.0.7 | v0.0.7 | v0.0.8 | v0.0.7 | — |
 | Lens and Mask | v1.0.1 | v1.0.1 | v1.0.2 | v1.0.2 | — |
 | Mask Menu Unlock | v1.0.2 | v1.0.2 | v1.0.2 | v1.0.3 | — |
@@ -79,7 +83,7 @@ Enable one Bunny Hood edition at a time. On Lichii and Fritchii, extract **Bunny
 
 **Hardware test** packages are available for the listed mods. Physical console compatibility is unverified.
 
-Use **Dynamic FPS** with the full Lichii collection. The separate FPS Unlock conflicts with Songbook Autoplay. Fritchii's main High Refresh mode works with the collection. Its additional High Refresh fixes are skipped. Start at 60 FPS.
+For the original six-mod collection on Lichii, use **Dynamic FPS**. The separate FPS Unlock conflicts with Songbook Autoplay. With Ice Arrow Water Platforms enabled, the tested stack skipped both built-in FPS patches. Fritchii’s main High Refresh mode worked with the original collection. The separate ice platform test used Max Resolution disabled.
 
 Use the ZIP for your platform and enable one Arrow Recovery edition at a time. Recovery covers normal arrows. Trees, water, full quivers, minigames, and long-session cleanup still need broader testing.
 
