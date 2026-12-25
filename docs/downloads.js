@@ -30,10 +30,11 @@ async function updateDownloadCounts() {
     const releases = await response.json();
     for (const release of releases) {
       for (const asset of release.assets) {
-        if (!/^OoT-Remake-.*\.zip$/i.test(asset.name)) continue;
+        const mod = asset.name.match(/^OoT-Remake-(.+?)-v\d.*\.zip$/i)?.[1].toLowerCase()
+          ?? asset.name.match(/^ripdzl\.(bunny-hood-speed-boost)_\d+\.\d+\.\d+\.lsmod$/i)?.[1].toLowerCase();
+        if (!counts.has(mod)) continue;
         total += asset.download_count;
-        const mod = asset.name.match(/^OoT-Remake-(.+?)-v\d.*\.zip$/i)?.[1].toLowerCase();
-        if (counts.has(mod)) counts.set(mod, counts.get(mod) + asset.download_count);
+        counts.set(mod, counts.get(mod) + asset.download_count);
       }
     }
     if (releases.length < 100) break;

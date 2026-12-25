@@ -86,8 +86,9 @@
       </td>
       <td>
         <strong><a href="https://ripdzl.github.io/OOT-Remake-Mods/#bunny-hood-speed-boost">Bunny Hood Speed Boost</a></strong><br>
-        <strong>Created</strong> Nov 7, 2026 · <strong>Updated</strong> Dec 5, 2026<br>
-        Choose the classic speed boost or a faster sprint with Postman dust. v2.1 follows Link’s sprint state and supports Longshot’s L3 toggle. The emulator ZIP includes the merged resource size table.<br>
+        <strong>Created</strong> Nov 7, 2026 · <strong>Updated</strong> Dec 25, 2026<br>
+        Classic boosts ground movement by 50%. Longshot also supports a Classic script. v2.1 adds sprint and Postman dust and supports Longshot’s L3 toggle.<br>
+        <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/download/bunny-hood-speed-boost-longshot-v0.1.0/ripdzl.bunny-hood-speed-boost_0.1.0.lsmod">Longshot Classic v0.1.0 (.lsmod)</a> · <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-longshot-v0.1.0">Script setup</a><br>
         <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-r2">Release v1 (r2)</a> · <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-v2.1">Release v2.1</a><br>
         <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/download/bunny-hood-speed-boost-v2.1/OoT-Remake-Bunny-Hood-Speed-Boost-v2.1-Game1.1.1-Triforce-Longshot.zip">v2.1 Triforce / Longshot ZIP</a> · <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/download/bunny-hood-speed-boost-v2.1/OoT-Remake-Bunny-Hood-Speed-Boost-v2.1-Game1.1.1-Lichii-Fritchii.zip">v2.1 Lichii / Fritchii ZIP</a> · <a href="https://github.com/ripDZL/OOT-Remake-Mods/releases/download/bunny-hood-speed-boost-v2/OoT-Remake-Bunny-Hood-Speed-Boost-v2-Game1.1.1.zip">v2 legacy Hookshot ZIP</a>
       </td>
@@ -112,10 +113,10 @@ Use **game version 1.1.1** and choose the ZIP for your platform. [Mod catalog](h
 
 | Tested Windows build | Mod manager | Setup |
 | :-- | :-- | :-- |
-| Triforce v0.9.3.1 | [Triforce Manager v0.1.14 beta](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/triforce-mod-manager-v0.1.14) | [Triforce setup](https://ripdzl.github.io/OOT-Remake-Mods/#install-triforce) |
-| Longshot v4.1.0 | [Longshot Manager v0.1.10 beta](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/longshot-mod-manager-v0.1.10) | [Longshot setup](https://ripdzl.github.io/OOT-Remake-Mods/#install-longshot) |
+| Triforce v1.0 | [Triforce Manager v0.1.15 beta](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/triforce-mod-manager-v0.1.15) | [Triforce setup](https://ripdzl.github.io/OOT-Remake-Mods/#install-triforce) |
+| Longshot v4.3.1 | [Longshot Manager v0.1.11 beta](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/longshot-mod-manager-v0.1.11) | [Longshot setup](https://ripdzl.github.io/OOT-Remake-Mods/#install-longshot) |
 
-Build the base game first. Drop the shared Triforce / Longshot ZIPs into your manager, enable the mods, and click **Play**. Both managers show build progress in a live terminal and let you cancel a running build.
+Build the base game first. Import the shared Windows ZIPs, enable your mods, and click **Play**. Both managers show build progress in a live terminal and let you cancel a running build. On Longshot, use **Add mods** for native `.lsmod` packages. **Skip game rebuild** works with a prepared selection. Clear it for the first build or when the manager reports a new code patch.
 
 The Windows managers use **Temple of Time** by default. Open **Theme** to switch to **Lantern High Contrast**, with stronger outlines and explicit On and Off labels.
 
@@ -125,11 +126,13 @@ The Windows managers use **Temple of Time** by default. Open **Theme** to switch
 
 ## Compatibility
 
-The original six gameplay mods loaded together on Triforce v0.9.3.1 with Bunny Hood v1. Gameplay checks covered arrow pickup, Lens controls, all eight masks, automatic ledge jumping, and Songbook Autoplay. Bunny Hood v2.1 passed separate sprint, dust, and hood visibility checks. Manager v0.1.14 merged actor registries and resource budgets for Ice Arrow Water Platforms and Arrow Recovery. [Triforce v0.9.3.1 release notes](https://git.triforceproject.com/triforce/downloads/releases/tag/v0.9.3.1)
+On **Triforce v1.0**, Manager v0.1.15 ran all seven public Windows mods together with Classic Bunny Hood v1. All 67 patch records matched. Tests covered arrow pickup, Lens controls, eight masks, automatic ledge jumping, and Songbook Autoplay. A separate profile passed Bunny Hood v2.1 sprint, dust, and hood visibility checks. Use the standalone manager for Classic v1 (r2). [Triforce v1.0 release notes](https://git.triforceproject.com/triforce/downloads/releases/tag/v1.0)
 
-Longshot Manager v0.1.10 found the launcher-installed Longshot v4.1.0 builder and loaded a copied Water Temple save with 12 mods enabled. Earlier Longshot v4.0.0 gameplay checks covered arrow recovery and using Lens with Bunny Hood v2.1. [Longshot Manager release notes](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/longshot-mod-manager-v0.1.10)
+On **Longshot v4.3.1**, Manager v0.1.11 ran the Classic Bunny Hood script with Heart Log and a character retexture. Median speed on the same route was 7.57 m/s enabled and 5.19 m/s disabled. Arrow Recovery v0.0.7 switched on, off, and on again at startup using the same prepared executable. [Longshot Manager release notes](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/longshot-mod-manager-v0.1.11)
 
-Ice Arrow Water Platforms v0.2.4 loaded with its patches applied on Triforce v0.9.3.1, Longshot v4.1.0, and legacy Hookshot v3.0.2. Floe creation and expiry were verified in the Water Temple on Lichii build 457 and Fritchii v6.5. [Ice platform setup and test notes](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/ice-arrow-water-platforms-v0.2.4)
+**Ice Arrow Water Platforms v0.2.4** passed Water Temple floe creation and expiry checks on Triforce v1.0, Lichii build 457, and Fritchii v6.5. Longshot v4.1.0 and legacy Hookshot v3.0.2 passed save-load and patch checks. [Ice platform setup and test notes](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/ice-arrow-water-platforms-v0.2.4)
+
+### ZIP downloads by platform
 
 | Mod | Triforce / Longshot ZIP | Hookshot v3.0.2 (legacy) | Lichii 457 | Fritchii v6.5 | Switch 2 |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -141,7 +144,7 @@ Ice Arrow Water Platforms v0.2.4 loaded with its patches applied on Triforce v0.
 | Bunny Hood Speed Boost | v1 (r2) / v2.1 | v1 (r2) / v2 | v1 (r2) / v2.1 | v1 (r2) / v2.1 | v1 hardware test |
 | Songbook Autoplay | v1.0.2 | v1.0.2 | v1.0.2 | v1.0.2 | Hardware test |
 
-Enable one Bunny Hood edition at a time. On Lichii and Fritchii, extract **Bunny Hood v2** into the game's Mods folder and enable it in Add-Ons. If you use Arrow Recovery with v2.1, keep its mod folder named **`Z Arrow Recovery`** so Bunny Hood’s merged table takes priority. For Lichii, a [pre-named Arrow Recovery v0.0.8 ZIP](https://github.com/ripDZL/OOT-Remake-Mods/releases/download/totk-style-arrow-recovery-v0.0.8/OoT-Remake-TOTK-Style-Arrow-Recovery-v0.0.8-Game1.1.1-Lichii-Bunny-Hood-Compatible.zip) is available. Both emulators passed held-sprint testing on v2.1. [v2.1 setup and release notes](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-v2.1)
+Enable one Bunny Hood edition at a time. For Longshot Classic, use the intact `.lsmod` or the v1 (r2) ZIP. On Lichii and Fritchii, extract **Bunny Hood v2** into the game's Mods folder and enable it in Add-Ons. If you use Arrow Recovery with v2.1, keep its mod folder named **`Z Arrow Recovery`** so Bunny Hood’s merged table takes priority. For Lichii, a [pre-named Arrow Recovery v0.0.8 ZIP](https://github.com/ripDZL/OOT-Remake-Mods/releases/download/totk-style-arrow-recovery-v0.0.8/OoT-Remake-TOTK-Style-Arrow-Recovery-v0.0.8-Game1.1.1-Lichii-Bunny-Hood-Compatible.zip) is available. Both emulators passed held-sprint testing on v2.1. [v2.1 setup and release notes](https://github.com/ripDZL/OOT-Remake-Mods/releases/tag/bunny-hood-speed-boost-v2.1)
 
 **Hardware test** packages are available for the listed mods. Physical console compatibility is unverified.
 

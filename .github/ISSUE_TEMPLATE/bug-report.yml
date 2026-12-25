@@ -6,7 +6,7 @@ body:
     id: download
     attributes:
       label: Mod or manager version
-      description: Include the ZIP filename if you have it.
+      description: Include the ZIP or .lsmod filename if you have it.
       placeholder: "Lens and Mask v1.0.1, Triforce ZIP"
     validations:
       required: true
@@ -16,6 +16,7 @@ body:
       label: Platform
       options:
         - Triforce
+        - Longshot
         - Hookshot
         - Lichii
         - Fritchii
@@ -27,7 +28,7 @@ body:
     id: versions
     attributes:
       label: Game version and platform build
-      placeholder: "OoT 1.1.1, Triforce v0.5.0"
+      placeholder: "OoT 1.1.1, Triforce v1.0"
     validations:
       required: true
   - type: textarea
